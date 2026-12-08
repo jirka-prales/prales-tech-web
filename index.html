@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prales Tech</title>
+<meta name="description" content="Prales Tech makes playful apps and games. Home of Splat Cats, the party egg fight for up to 6 cats.">
+<meta name="theme-color" content="#DDF3EA">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-view="home">
+
+<!-- The jungle. Trees are placed by js/jungle.js. -->
+<div class="scene" aria-hidden="false">
+  <div class="sun"></div>
+  <svg class="ground" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 100V50h100v50z" fill="#B2E3CF"/>
+    <path d="M0 100V60q15-3 30 0t35-1 35 1v40z" fill="#93D7BC"/>
+    <path d="M0 100V75q20-4 45 0t55-1v26z" fill="#6CC5A2"/>
+    <path d="M0 100V90q25-3 50 0t50 0v10z" fill="#4AAE88"/>
+  </svg>
+  <svg class="backdrop" id="backdrop" aria-hidden="true"></svg>
+  <div class="trees" id="trees">
+    <div class="tree logo-tree" id="tree-prales">
+      <a class="sign sign-prales" href="#prales" aria-label="Prales Tech: contact">
+        <img src="img/prales-tech-logo.png" alt="Prales Tech">
+      </a>
+    </div>
+    <div class="tree logo-tree" id="tree-splatcats">
+      <a class="sign sign-icon" href="#splatcats" aria-label="Splat Cats: about the game">
+        <img src="img/splatcats-icon.png" alt="Splat Cats">
+      </a>
+    </div>
+  </div>
+  <div class="fern fern-l"><svg viewBox="0 0 300 300" aria-hidden="true"><g transform="rotate(-8 20 300)"><path d="M20 300C54 216.0 54 90.0 20 20C-14 90.0 -14 216.0 20 300Z" fill="#0B5545"/><path d="M20 296V32" stroke="#04342C" stroke-opacity=".25" stroke-width="2.5"/></g><g transform="rotate(22 20 300)"><path d="M20 300C52 225.0 52 112.5 20 50C-12 112.5 -12 225.0 20 300Z" fill="#127A5A"/><path d="M20 296V62" stroke="#04342C" stroke-opacity=".25" stroke-width="2.5"/></g><g transform="rotate(48 20 300)"><path d="M20 300C50 234.0 50 135.0 20 80C-10 135.0 -10 234.0 20 300Z" fill="#0E6A50"/><path d="M20 296V92" stroke="#04342C" stroke-opacity=".25" stroke-width="2.5"/></g><g transform="rotate(72 20 300)"><path d="M20 300C46 249.0 46 172.5 20 130C-6 172.5 -6 249.0 20 300Z" fill="#1F8F67"/><path d="M20 296V142" stroke="#04342C" stroke-opacity=".25" stroke-width="2.5"/></g><g transform="rotate(8 20 300)"><path d="M20 300C48 240.0 48 150.0 20 100C-8 150.0 -8 240.0 20 300Z" fill="#1A8560"/><path d="M20 296V112" stroke="#04342C" stroke-opacity=".25" stroke-width="2.5"/></g></svg></div>
+  <div class="fern fern-r"><svg viewBox="0 0 300 300" aria-hidden="true"><g transform="rotate(-8 20 300)"><path d="M20 300C54 216.0 54 90.0 20 20C-14 90.0 -14 216.0 20 300Z" fill="#0B5545"/><path d="M20 296V32" stroke="#04342C" stroke-opacity=".25" stroke-width="2.5"/></g><g transform="rotate(22 20 300)"><path d="M20 300C52 225.0 52 112.5 20 50C-12 112.5 -12 225.0 20 300Z" fill="#127A5A"/><path d="M20 296V62" stroke="#04342C" stroke-opacity=".25" stroke-width="2.5"/></g><g transform="rotate(48 20 300)"><path d="M20 300C50 234.0 50 135.0 20 80C-10 135.0 -10 234.0 20 300Z" fill="#0E6A50"/><path d="M20 296V92" stroke="#04342C" stroke-opacity=".25" stroke-width="2.5"/></g><g transform="rotate(72 20 300)"><path d="M20 300C46 249.0 46 172.5 20 130C-6 172.5 -6 249.0 20 300Z" fill="#1F8F67"/><path d="M20 296V142" stroke="#04342C" stroke-opacity=".25" stroke-width="2.5"/></g><g transform="rotate(8 20 300)"><path d="M20 300C48 240.0 48 150.0 20 100C-8 150.0 -8 240.0 20 300Z" fill="#1A8560"/><path d="M20 296V112" stroke="#04342C" stroke-opacity=".25" stroke-width="2.5"/></g></svg></div>
+  <p class="hint">Tap a sign</p>
+</div>
+
+<main>
+  <div class="spacer"></div>
+
+  <section class="card card-prales" id="about-prales" hidden>
+    <h1>Prales Tech</h1>
+    <p class="lead">We make playful apps and games.</p>
+    <ul class="contact">
+      <li><span class="v">Jiří Vaněk</span></li>
+      <li><span class="k">Email</span><a href="mailto:hello@prales.tech">hello@prales.tech</a></li>
+      <li><span class="k">Phone</span><span class="v"><a href="tel:+420775160385">+420&nbsp;775&nbsp;160&nbsp;385</a> · <a href="https://wa.me/420775160385">WhatsApp</a></span></li>
+      <li><span class="k">Games</span><a href="#splatcats">Splat Cats</a></li>
+    </ul>
+    <footer>© 2026 Prales Tech</footer>
+  </section>
+
+  <section class="card card-splat" id="about-splatcats" hidden>
+    <div class="splat-head">
+      <img class="banner" src="img/splatcats-banner.png" alt="Splat Cats">
+      <p class="tagline">Egg your friends. Eat first!</p>
+    </div>
+    <p>A party game for everyone in the room. Grab your phones, tablets, Macs or Apple TV, join the same Wi-Fi, and up to 6 cats race through one big house for snacks. Everyone has eggs.</p>
+    <ul class="chips">
+      <li>Up to 6 players</li>
+      <li>Same Wi-Fi, no accounts</li>
+      <li>iPhone · iPad · Mac · Apple TV</li>
+      <li>Online with Game Center</li>
+    </ul>
+    <!-- TODO: replace with a real screenshot: <img src="img/splatcats-screenshot.jpg" alt="Cats throwing eggs in the living room"> -->
+    <figure class="shot">
+      <div class="shot-screen"><img src="img/splatcats-icon.png" alt=""><span>Screenshots coming soon</span></div>
+    </figure>
+    <!-- TODO: when the game is live, link the App Store page and use Apple's official badge -->
+    <a class="store soon" aria-disabled="true">Coming soon to the App&nbsp;Store</a>
+    <p class="links"><a href="splatcats/support/">Support</a> · <a href="splatcats/privacy/">Privacy policy</a></p>
+    <footer>© 2026 Prales Tech</footer>
+  </section>
+</main>
+
+<script src="js/jungle.js"></script>
+<script src="js/birds.js"></script>
+</body>
+</html>

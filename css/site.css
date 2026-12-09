@@ -1,4 +1,5 @@
-@font-face { font-family: "Gluten"; src: url("../fonts/Gluten.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+/* only the tagline's letters, weight 400, upright: remake with fonttools when the tagline changes (see fonts/README.md) */
+@font-face { font-family: "Gluten"; src: url("../fonts/gluten-tagline.woff2") format("woff2"); font-display: swap; }
 
 :root {
   --sky: #DDF3EA;
@@ -136,7 +137,7 @@ body:not([data-view="home"]) .spacer { height: 60vh; height: 60svh; }
 .card-splat { color: var(--purple-ink); }
 .splat-head { margin: -26px -22px 18px; padding: 22px 22px 14px; background: var(--purple); border-radius: 28px 28px 0 0; text-align: center; }
 .banner { width: 100%; max-width: 420px; height: auto; display: block; margin: 0 auto; filter: drop-shadow(0 4px 0 rgba(0, 0, 0, .25)); }
-.tagline { font-family: "Gluten", ui-rounded, system-ui, sans-serif; font-variation-settings: "slnt" 0; font-size: 22px; color: #FFE7A8; margin: 6px 0 0 !important; }
+.tagline { font-family: "Gluten", ui-rounded, system-ui, sans-serif; font-size: 22px; color: #FFE7A8; margin: 6px 0 0 !important; }
 .chips { list-style: none; padding: 0; margin: 4px 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips li { background: var(--lilac); color: var(--purple); border-radius: 999px; padding: 5px 12px; font-size: 14px; font-weight: 600; }
 

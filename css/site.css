@@ -141,7 +141,20 @@ body:not([data-view="home"]) .spacer { height: 60vh; height: 60svh; }
 .chips li { background: var(--lilac); color: var(--purple); border-radius: 999px; padding: 5px 12px; font-size: 14px; font-weight: 600; }
 
 .shot { margin: 0 0 18px; padding: 8px; background: #1d1d1f; border-radius: 22px; }
-.shot img { display: block; width: 100%; height: auto; border-radius: 15px; }
+.shot-frame { position: relative; aspect-ratio: 16 / 10; border-radius: 15px; overflow: hidden; touch-action: pan-y; }
+.shot-frame img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s ease; }
+.shot-frame img.on { opacity: 1; }
+.shot-arrow { position: absolute; top: 50%; width: 40px; height: 40px; margin-top: -20px; padding: 0 0 4px; border: 0; border-radius: 50%;
+  background: rgba(255, 255, 255, .85); color: var(--purple); font: 700 30px/1 system-ui, sans-serif; cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .25); opacity: .85; transition: opacity .2s, transform .2s; }
+.shot-arrow:hover, .shot-arrow:focus-visible { opacity: 1; transform: scale(1.08); }
+.shot-arrow.prev { left: 10px; }
+.shot-arrow.next { right: 10px; }
+.shot-dots { display: flex; justify-content: center; gap: 4px; padding-top: 6px; }
+.shot-dots button { width: 22px; height: 22px; padding: 0; border: 0; background: none; cursor: pointer; }
+.shot-dots button::before { content: ""; display: block; width: 8px; height: 8px; margin: auto; border-radius: 50%; background: #5a5a60; transition: background .3s, transform .3s; }
+.shot-dots button[aria-current="true"]::before { background: #fff; transform: scale(1.25); }
+@media (prefers-reduced-motion: reduce) { .shot-frame img { transition: none; } }
 
 .store { display: block; text-align: center; padding: 14px 18px; border-radius: 16px; background: #000; color: #fff; text-decoration: none; font-weight: 700; }
 .store.soon { background: var(--lilac); color: var(--purple); cursor: default; }

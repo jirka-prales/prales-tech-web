@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#DDF3EA">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="css/site.css?v=3">
+<link rel="stylesheet" href="css/site.css?v=4">
 </head>
 <body data-view="home">
 
@@ -66,9 +66,22 @@
       <li>iPhone · iPad · Mac · Apple TV</li>
       <li>Online with Game Center</li>
     </ul>
-    <figure class="shot">
-      <img src="img/splatcats-screenshot.jpg" width="1200" height="724" loading="lazy"
-           alt="Two cats in the dining room of the house, a basket of eggs in front and a mouse by the wall">
+    <figure class="shot" aria-roledescription="carousel" aria-label="Splat Cats screenshots">
+      <div class="shot-frame">
+        <img src="img/splatcats-dining.jpg" width="1200" height="750" class="on"
+             alt="Five cats in the dining room: yours throws an egg at Snow White, Mittens leaps over the rug and Shadow has egg on his head">
+        <img src="img/splatcats-eggy-closeup.jpg" width="1200" height="750" loading="lazy" aria-hidden="true"
+             alt="Close-up of Shadow, a black cat with a fried egg on his head, splats all over the floor and Cocoa throwing the next egg">
+        <img src="img/splatcats-kitchen-mouse.jpg" width="1200" height="750" loading="lazy" aria-hidden="true"
+             alt="A mouse runs off with a fish across the kitchen floor while cats chase it and an egg flies toward it">
+        <img src="img/splatcats-kids-room.jpg" width="1200" height="750" loading="lazy" aria-hidden="true"
+             alt="In the kids' room upstairs Bluebell leaps over the rug, eggs fly across the room and a mouse runs past">
+        <img src="img/splatcats-hall.jpg" width="1200" height="750" loading="lazy" aria-hidden="true"
+             alt="In the hall your cat throws an egg at Shadow by the stairs, Cocoa aims from the left and a mouse sits in the corner">
+        <button class="shot-arrow prev" type="button" aria-label="Previous screenshot">‹</button>
+        <button class="shot-arrow next" type="button" aria-label="Next screenshot">›</button>
+      </div>
+      <div class="shot-dots"></div>
     </figure>
     <!-- TODO: when the game is live, link the App Store page and use Apple's official badge -->
     <a class="store soon" aria-disabled="true">Coming soon to the App&nbsp;Store</a>
@@ -77,7 +90,8 @@
   </section>
 </main>
 
-<script src="js/jungle.js?v=3"></script>
-<script src="js/birds.js?v=3"></script>
+<script src="js/jungle.js?v=4"></script>
+<script src="js/birds.js?v=4"></script>
+<script src="js/shots.js?v=4"></script>
 </body>
 </html>

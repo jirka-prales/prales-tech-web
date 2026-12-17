@@ -160,7 +160,6 @@ body:not([data-view="home"]) .spacer { height: 60vh; height: 60svh; }
 @media (prefers-reduced-motion: reduce) { .shot-frame img { transition: none; } }
 
 .store { display: block; text-align: center; padding: 14px 18px; border-radius: 16px; background: #000; color: #fff; text-decoration: none; font-weight: 700; }
-.store.soon { background: var(--lilac); color: var(--purple); cursor: default; }
 .links { margin-top: 16px !important; text-align: center; font-size: 15px; }
 .links a { color: var(--purple); font-weight: 600; }
 

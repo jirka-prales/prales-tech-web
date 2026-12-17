@@ -325,6 +325,13 @@
   for (let i = 0; i < TREES; i++) { const z = 2.2 + 20 * Math.random() ** 1.5; plant(pick(TREE_KINDS), z, z < 4 ? 0.3 : 0); }
   for (let i = 0; i < BUSHES; i++) { const z = 2.1 + 12 * Math.random() ** 1.3; plant(pick(BUSH_KINDS), z, z < 3 ? 0.28 : 0); }
   go("home", false);
+  // Show each logo only once its picture is decoded. Safari sized a logo's layer, shadow included, while its
+  // picture was still loading and kept that size: the logo then showed without its shadow, or not at all.
+  // The hint comes with the first logo, so there is always something to tap.
+  for (const el of Object.values(logos)) {
+    const sign = el.querySelector(".sign"), show = () => { sign.classList.add("shown"); body.classList.add("signs"); };
+    sign.querySelector("img").decode().then(show, show);
+  }
   const start = fromHash();
   if (start !== "home") setTimeout(() => go(start, true), 400);   // a link to a logo walks up to it
 

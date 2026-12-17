@@ -8,7 +8,9 @@
 <meta name="theme-color" content="#DDF3EA">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="css/site.css?v=6">
+<link rel="preload" href="img/prales-tech-logo.webp" as="image" fetchpriority="high">
+<link rel="preload" href="img/splatcats-icon.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="css/site.css?v=7">
 </head>
 <body data-view="home">
 
@@ -25,12 +27,12 @@
   <div class="trees" id="trees">
     <div class="logo-tree" id="tree-prales">
       <a class="sign sign-prales" href="#prales" aria-label="Prales Tech: contact">
-        <img src="img/prales-tech-logo.webp" alt="Prales Tech">
+        <img src="img/prales-tech-logo.webp" width="600" height="478" fetchpriority="high" alt="Prales Tech">
       </a>
     </div>
     <div class="logo-tree" id="tree-splatcats">
       <a class="sign sign-icon" href="#splatcats" aria-label="Splat Cats: about the game">
-        <img src="img/splatcats-icon.webp" alt="Splat Cats">
+        <img src="img/splatcats-icon.webp" width="512" height="512" fetchpriority="high" alt="Splat Cats">
       </a>
     </div>
   </div>
@@ -90,8 +92,8 @@
   </section>
 </main>
 
-<script src="js/jungle.js?v=6"></script>
-<script src="js/birds.js?v=6"></script>
-<script src="js/shots.js?v=6"></script>
+<script src="js/jungle.js?v=7"></script>
+<script src="js/birds.js?v=7"></script>
+<script src="js/shots.js?v=7"></script>
 </body>
 </html>

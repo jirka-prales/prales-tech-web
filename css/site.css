@@ -54,7 +54,9 @@ a { color: var(--teal); }
   display: block; transform-origin: 50% 50%; pointer-events: auto;
   animation: float 5s ease-in-out infinite;
   -webkit-user-drag: none;
+  opacity: 0; transition: opacity .25s;   /* shown by js/jungle.js once its picture is decoded */
 }
+.sign.shown { opacity: 1; }
 .sign img { display: block; width: 100%; height: auto; filter: drop-shadow(0 1.2em .8em rgba(4, 52, 44, .32)); pointer-events: none; }
 .sign-icon { left: 29%; width: 42%; animation-delay: -2.5s; }
 .sign-icon img { border-radius: 22%; }
@@ -73,7 +75,7 @@ a { color: var(--teal); }
   box-shadow: 0 3px 0 rgba(4, 52, 44, .18);
   animation: bounce 2.2s ease-in-out infinite; transition: opacity .4s;
 }
-body:not([data-view="home"]) .hint { opacity: 0; pointer-events: none; }
+body:not([data-view="home"]) .hint, body:not(.signs) .hint { opacity: 0; pointer-events: none; }
 @keyframes bounce { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, -6px); } }
 
 /* ---------- birds ---------- */

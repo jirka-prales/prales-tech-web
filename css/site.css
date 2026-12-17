@@ -159,7 +159,9 @@ body:not([data-view="home"]) .spacer { height: 60vh; height: 60svh; }
 .shot-dots button[aria-current="true"]::before { background: #fff; transform: scale(1.25); }
 @media (prefers-reduced-motion: reduce) { .shot-frame img { transition: none; } }
 
-.store { display: block; text-align: center; padding: 14px 18px; border-radius: 16px; background: #000; color: #fff; text-decoration: none; font-weight: 700; }
+/* Apple's badge: at least 40 px tall, with clear space of a quarter of its height around it */
+.store { display: block; width: fit-content; margin: 18px auto; }
+.store img { display: block; height: 54px; width: auto; }
 .links { margin-top: 16px !important; text-align: center; font-size: 15px; }
 .links a { color: var(--purple); font-weight: 600; }
 
